@@ -1,5 +1,7 @@
 Welcome to the XDisPlace wiki!
 
+![The header of XDisPlace.](https://i.ytimg.com/vi_webp/oGfh3WGigXA/mqdefault.webp)
+
 Here you find all additional Information's to build your own XDisPlace project.
 
 # About
