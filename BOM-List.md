@@ -26,5 +26,9 @@ This means screws, washers or other components
 |Describe|Count|Links|Price|
 |---|---|---|---|---|
 |10 Screw M2x30|1|[ebay](http://www.ebay.de/itm/181566223906)|$3|
+|10 Quadratic M10|1|[ebay](http://www.ebay.de/itm/310863175923)|$2|
+|Threaded rod M10|1|Hardware store|$5|
+|MDF panel's 300*150mm|10|Hardware Store|$4|
+
 
 
