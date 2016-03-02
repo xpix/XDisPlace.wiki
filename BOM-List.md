@@ -10,6 +10,8 @@ Sure we need this, it's maybe possible to have different CNC Controller as TinyG
 |Stepper Driver DRV8826  |2|[ebay](http://www.ebay.com/itm/181847205945)         |$4  |china|
 |Nema 8 Stepper 8HY0001-7SK|1|[robbodigg](http://www.robotdigg.com/product/43/Nema8+Hollow+Shaft+Stepper+Motor)|$20  |china|
 |Adapter with JUKI Nozzle 503 |1|[robbodigg](http://www.robotdigg.com/product/517/Nozzle+w/+Adapter+to+5mm+Hollow+Shaft+Stepper)        |$30  |china|
+|2MP Endoscope|1|[ebay](http://www.ebay.de/itm/400981655748)|$20|china|
+|MOSFET Driver|2|[ebay](http://www.ebay.de/itm/301834235208)|$3|china|
 
 ## 3d prints
 That's the 3d printed part's you need. You can order them at <http://3dhubs.com>, a great website searched for a friend with a 3d printer and you can order this for mostly cheap prices :)
@@ -21,5 +23,8 @@ That's the 3d printed part's you need. You can order them at <http://3dhubs.com>
 ## Mechanics
 This means screws, washers or other components
 
+|Describe|Count|Links|Price|
+|---|---|---|---|---|
+|10 Screw M2x30|1|[ebay](http://www.ebay.de/itm/181566223906)|$3|
 
 
