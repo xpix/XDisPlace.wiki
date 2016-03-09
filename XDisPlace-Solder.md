@@ -5,7 +5,9 @@ _At this time, it's only an project draft. I want to list all founded tips & art
 The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/7331536931.html)(up to 200°) and control them via a ESP8266. This little guy will read the temperature and control via [SSD](http://www.ebay.de/itm/351584833428)(25A) the heater a kind off this graph:
 
 [Solder paste 140°](http://www.ebay.de/itm/191738300902)
+
 ![Temperature Graph](http://g02.s.alicdn.com/kf/HTB1fkPHGpXXXXaIXVXXq6xXFXXXA/200470886/HTB1fkPHGpXXXXaIXVXXq6xXFXXXA.jpg)
+
 [Solder Paste 180°](http://www.ebay.com/itm/321616069578)
 
 # Parts and Tools:
