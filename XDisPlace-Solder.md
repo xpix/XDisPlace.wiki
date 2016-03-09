@@ -8,6 +8,15 @@ The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/73315369
 ![Temperature Graph](http://g02.s.alicdn.com/kf/HTB1fkPHGpXXXXaIXVXXq6xXFXXXA/200470886/HTB1fkPHGpXXXXaIXVXXq6xXFXXXA.jpg)
 [Solder Paste 180°](http://www.ebay.com/itm/321616069578)
 
+# Parts and Tools:
+* [Heat elements](http://www.aliexpress.com/snapshot/7331536931.html)
+* [Solder paste 140°](http://www.ebay.de/itm/191738300902)
+* [Solder Paste 180°](http://www.ebay.com/itm/321616069578)
+* [NodeMcu](http://www.ebay.de/itm/381303446767)
+* [PT100 Temperature Sensor](http://www.ebay.de/itm/290337098394)
+
+
+
 # Code
 Set a JSON Server and get and set the temperature. Get temperature via PT100 Sensor on a Analog pin, exists only on the new modules:  http://www.instructables.com/id/ESP8266-ADC-Analog-Sensors/
 
