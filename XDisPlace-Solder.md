@@ -1,13 +1,19 @@
-## At this time, it's only an project draft. I want to list all founded tips & articles about this topic
+_At this time, it's only an project draft. I want to list all founded tips & articles about this topic_
 
 # Description
 
-The idea behind, use Heatpads (up to 200°) and control them via a ESP8266. This little guy will read the temperature and control the heater a kind ofthis graph:
+The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/7331536931.html)(up to 200°) and control them via a ESP8266. This little guy will read the temperature and control via [SSD](http://www.ebay.de/itm/351584833428)(25A) the heater a kind off this graph:
 
+[Solder paste 140°](http://www.ebay.de/itm/191738300902)
+![Temperature Graph](http://g02.s.alicdn.com/kf/HTB1fkPHGpXXXXaIXVXXq6xXFXXXA/200470886/HTB1fkPHGpXXXXaIXVXXq6xXFXXXA.jpg)
+[Solder Paste 180°](http://www.ebay.com/itm/321616069578)
 
+# Code
+Set a JSON Server and get and set the temperature. Get temperature via PT100 Sensor on a Analog pin, exists only on the new modules:  http://www.instructables.com/id/ESP8266-ADC-Analog-Sensors/
+
+The set methode, will power up the SSD via Digital Pin (on/off) and measure the temperature. Hold ths temperature until to next "set" command.
+
+Chilipeppr will poll every 10 seconds via get and care about the graph.
 
 [Code example](http://www.instructables.com/answers/ESP8266-wifi-module-data-logger/#CGBKECJI2BR9Z7I)
 
-![](https://drive.google.com/file/d/0B2sByuEg4663OXoxTmRnSm1HS3RfVjdlbEhoTEVYV3BJRzhN/view?usp=sharing)
-![](https://drive.google.com/open?id=0B2sByuEg4663OXoxTmRnSm1HS3RfVjdlbEhoTEVYV3BJRzhN)
-![Test for Heatpad's](blob:https%3A//mail.google.com/a707ab6d-0a0b-4405-b7b0-ca71e46441c2)
