@@ -16,6 +16,8 @@ The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/73315369
 * [Solder Paste 180°](http://www.ebay.com/itm/321616069578)
 * [NodeMcu](http://www.ebay.de/itm/381303446767)
 * [PT100 Temperature Sensor](http://www.ebay.de/itm/290337098394)
+* [Power Supply 12V/10A](http://www.ebay.de/itm/361388568624)
+
 
 
 
