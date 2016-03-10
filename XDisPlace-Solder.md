@@ -21,16 +21,15 @@ The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/73315369
 * [PT100 Temperature Sensor](http://www.ebay.de/itm/290337098394)
 * [Power Supply 12V/10A](http://www.ebay.de/itm/361388568624)
 
-
-
-
 # Code
 Set a JSON Server and get and set the temperature. Get temperature via PT100 Sensor on a Analog pin, exists only on the new modules:  http://www.instructables.com/id/ESP8266-ADC-Analog-Sensors/
 
-The set methode, will power up the SSD via Digital Pin (on/off) and measure the temperature. Hold ths temperature until to next "set" command.
+The set methode, will power up the SSD via Digital Pin (on/off) and measure the temperature with [http://www.ebay.com/itm/131609531921](this module). Hold ths temperature until to next "set" command.
 
 Chilipeppr will poll every 10 seconds via get and care about the graph.
 
 [Code example to read a PT100](http://www.instructables.com/answers/ESP8266-wifi-module-data-logger/#CGBKECJI2BR9Z7I)
 [PID Temperature Controller](http://forum.arduino.cc/index.php?topic=375531.0)
 
+# Sources
+* [Reflow PCB with BT & Atmega8L and Code](http://andybrown.me.uk/2015/07/12/awreflow2)
