@@ -38,3 +38,4 @@ Chilipeppr will poll every 10 seconds via get and care about the graph.
 * [Arduino Reflow Controller](https://github.com/0xpit/reflowovencontroller)
 * [More simple Reflow controller](https://github.com/rocketscream/Reflow-Oven-Controller/blob/master/reflowOvenController.ino)
 * [Very simple Reflow Controller](https://github.com/Ttl/reflow-controller/tree/master/software/microprocessor)
+* [https://github.com/engineertype/ControLeo2/tree/master/ControLeo2](ControlLeo)
