@@ -33,6 +33,9 @@ Chilipeppr will poll every 10 seconds via get and care about the graph.
 [Code example to read a PT100](http://www.instructables.com/answers/ESP8266-wifi-module-data-logger/#CGBKECJI2BR9Z7I)
 [PID Temperature Controller](http://forum.arduino.cc/index.php?topic=375531.0)
 
+# Driver ESP8266
+[max6675](https://github.com/eadf/esp8266_max6675)
+
 # Sources
 * [**Arduino Reflow Controller**](https://github.com/0xpit/reflowovencontroller)
 * [Reflow PCB with BT & Atmega8L and Code](http://andybrown.me.uk/2015/07/12/awreflow2)
