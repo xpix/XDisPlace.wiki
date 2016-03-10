@@ -35,7 +35,7 @@ Chilipeppr will poll every 10 seconds via get and care about the graph.
 
 # Driver ESP8266
 * [max6675](https://github.com/eadf/esp8266_max6675)
-* [**EASY: **Wiring MAX6675 on ESP12](http://www.14core.com/wiring-thermocouple-max6675-on-esp8266-12e-nodemcu/)
+* [**EASY:** Wiring MAX6675 on ESP12](http://www.14core.com/wiring-thermocouple-max6675-on-esp8266-12e-nodemcu/)
 * [**Adafruit LIB MAX6675**](https://github.com/adafruit/MAX6675-library)
 
 # Sources
