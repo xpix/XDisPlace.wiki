@@ -2,8 +2,7 @@ _At this time, it's only an project draft. I want to list all founded tips & art
 
 # Description
 
-The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/7331536931.html)(up to 200°) and control them via a ESP8266. This little guy will read the temperature and control via [SSD](http://www.ebay.de/itm/351584833428)(25A) the heater a kind off this graph:
-
+The idea behind, use [Heat elements](http://www.aliexpress.com/snapshot/7331536931.html)(up to 200°) and control them via a ESP8266. This little guy will read the temperature and control via [SSD](http://www.ebay.de/itm/351584833428)(25A) the heater a kind off this graph. *In short a PID Controller for Solder Reflow process...*
 
 [Solder Paste 140°](http://www.ebay.com/itm/321616069578)
 
@@ -30,5 +29,6 @@ The set methode, will power up the SSD via Digital Pin (on/off) and measure the 
 
 Chilipeppr will poll every 10 seconds via get and care about the graph.
 
-[Code example](http://www.instructables.com/answers/ESP8266-wifi-module-data-logger/#CGBKECJI2BR9Z7I)
+[Code example to read a PT100](http://www.instructables.com/answers/ESP8266-wifi-module-data-logger/#CGBKECJI2BR9Z7I)
+[PID Temperature Controller](http://forum.arduino.cc/index.php?topic=375531.0)
 
