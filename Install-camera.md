@@ -1,3 +1,7 @@
+# Hardware
+
+Use a new Endoscope HD Camera, here an example: http://www.ebay.de/itm/400981655748
+
 # Software
 
 https://github.com/jacksonliam/mjpg-streamer
