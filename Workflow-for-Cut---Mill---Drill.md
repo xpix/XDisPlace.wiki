@@ -32,11 +32,11 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 
 |Describe|G-Code|Automatic|Process|
 |---|---|---|---|
-|Toolchange **Driller**|manual||Mill|
-|Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G10 L2 P1 _Zdiff_<br>G0 Z1|X|Mill|
-|Spindle on|M3||Mill|
-|Start Mill|chilipeppr gcode|X|Mill|
-|Spindle off|M5||Mill|
+|Toolchange **Driller**|manual||Drill|
+|Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G10 L2 P1 _Zdiff_<br>G0 Z1|X|Drill|
+|Spindle on|M3||Drill|
+|Start Mill|chilipeppr gcode|X|Drill|
+|Spindle off|M5||Drill|
 
 
 
