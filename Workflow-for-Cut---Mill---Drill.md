@@ -11,7 +11,7 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 |Set Zero from Platform|G10 L2 P1 X-133.5 Y108.5|X|Cut|
 |Move to Toolchange|G0 Z5 Y-100 X0|X|Cut|
 |Toolchange **Diamond Cutter**|manual||Cut|
-|Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G10 L2 P1 _Zdiff_<br>G0 Z1|X|Cut|
+|Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G10 L20 P1 _Z0_(or G92 Z0)<br>G0 Z1|X|Cut|
 |Autolevel|(chilipeppr_pause autolevel)|X|Cut|
 |Remove Touchcable|manual(**solutions**)||Cut|
 |Spindle on|M3||Cut|
