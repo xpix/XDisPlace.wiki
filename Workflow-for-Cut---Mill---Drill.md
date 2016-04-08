@@ -13,7 +13,7 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 |Toolchange **Diamond Cutter**|manual||Cut|
 |Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G28.3 Z0<br>G0 Z1|X|Cut|
 |Autolevel|(chilipeppr_pause autolevel)|X|Cut|
-|Remove Touchcable|manual(**solutions**)||Cut|
+|Calculate Tool Offset|[Automatic](https://github.com/xpix/XDisPlace/wiki/Tool-length-Sensor)||Cut|
 |Spindle on|M3||Cut|
 |Start Cut|chilipeppr gcode|X|Cut|
 |Spindle off|M5||Cut|
