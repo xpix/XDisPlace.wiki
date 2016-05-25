@@ -3,7 +3,7 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 * dia = outside diameter of endmill
 * diff = displayed diff to z zero after touch
 
-# Cut diamensions
+# Cut dimensions
 |Describe|G-Code|Automatic|Process|
 |---|---|---|---|
 |Move Z to secure position|manual||Cut|
@@ -11,7 +11,7 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 |Set Zero from Platform|G10 L2 P1 X-133.5 Y108.5|X|Cut|
 |Move to Toolchange|G0 Z5 Y-100 X0|X|Cut|
 |Toolchange **Diamond Cutter**|[XATC](https://github.com/xpix/XATC)||Cut|
-|Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G28.3 Z0<br>G0 Z1|X|Cut|
+|Touchprobe|(chilipeppr_pause contact)<br>G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G28.3 Z0<br>G0 Z1|X|Cut|
 |Autolevel|(chilipeppr_pause autolevel)|X|Cut|
 |Calculate Tool Offset|[Tool-length-Sensor](https://github.com/xpix/XDisPlace/wiki/Tool-length-Sensor)||Cut|
 |Spindle on|M3||Cut|
