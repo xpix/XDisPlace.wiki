@@ -10,10 +10,10 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 |Homing|G28.2 X0 Y0|X|Cut|
 |Set Zero from Platform|G10 L2 P1 X-133.5 Y108.5|X|Cut|
 |Move to Toolchange|G0 Z5 Y-100 X0|X|Cut|
-|Toolchange **Diamond Cutter**|manual||Cut|
+|Toolchange **Diamond Cutter**|[XATC](https://github.com/xpix/XATC)||Cut|
 |Touchprobe|G0 X-_(2*dia)_ _Y-(2*dia)_<br>G38.2 Z-10 F22<br>G28.3 Z0<br>G0 Z1|X|Cut|
 |Autolevel|(chilipeppr_pause autolevel)|X|Cut|
-|Calculate Tool Offset|[Automatic](https://github.com/xpix/XDisPlace/wiki/Tool-length-Sensor)||Cut|
+|Calculate Tool Offset|[Tool-length-Sensor](https://github.com/xpix/XDisPlace/wiki/Tool-length-Sensor)||Cut|
 |Spindle on|M3||Cut|
 |Start Cut|chilipeppr gcode|X|Cut|
 |Spindle off|M5||Cut|
@@ -45,7 +45,6 @@ That's a worklflow for me a nite to discover which steps can i include as automa
 
 # Solutions
 * remove touchcable. May we can connect touchcable direkt to spindle, if we run in some inteferences, use a small relay to connect/deconnect the probe wires.
-
 
 
 
