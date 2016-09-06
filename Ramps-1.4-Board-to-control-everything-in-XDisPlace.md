@@ -1,4 +1,4 @@
-The question is, why this board and not an TinyG or Smoothiboard. Cuz it is what it is :) We use repetier as firmware, i can change the methods very easy and the best point. It is not neccessary that i have an event system in chilipeppr. 
+The question is, why this board and not an TinyG or Smoothiboard. Cuz it is what it is :) We use [g2core](https://github.com/synthetos/g2/tree/edge-100) as firmware, i can change the methods very easy and the best point. It is not neccessary that i have an event system in chilipeppr. 
 
 Put a Dispenser Drop ... old flavor:
 1. Move machine to XYZ of SMD Pad
